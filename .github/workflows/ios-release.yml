@@ -1,10 +1,7 @@
 name: iOS Release — Build & Upload to TestFlight
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'ios/**'
+  # Só manual: enviar ao TestFlight exige comando explícito do Paulo (AGE-6021).
   workflow_dispatch:
 
 jobs:
